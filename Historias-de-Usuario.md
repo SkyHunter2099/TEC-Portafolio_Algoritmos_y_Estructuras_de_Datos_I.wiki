@@ -1,0 +1,1 @@
+Welcome to the TEC-Portafolio_Algoritmos_y_Estructuras_de_Datos_I wiki!
