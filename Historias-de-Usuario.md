@@ -10,4 +10,11 @@ Yo como usuario quiero quiero guardar mi progreso en un archivo.
 
 Yo como usuario quiero cargar un archivo con mi proyecto guardado con el circuito.
 
+Yo como usuario quiero tener una paleta de componentes.
+Yo como usuario quiero crear un ciruito a mi gusto.
+Yo como usuario quiero enlazar mis componentes.
+Yo como usuario quiero darle un valor a de verdad a la cabeza de mis componentes.
+Yo como usuario quiero guardar un circuito en paleta de componentes.
+Yo como usuario quiero utilizar mi circuito luego de guardarlo.
+
 
