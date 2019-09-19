@@ -4,7 +4,7 @@
 ----
 
 > Los componentes básicos ofrecidos por este sistema son:
-
+> 
 > ![](https://github.com/SkyHunter2099/TEC-Portafolio_Algoritmos_y_Estructuras_de_Datos_I/blob/master/Project%20%231%20Circuit%20Designer/src/Images/Componentes.png)
 
 La aplicación permite al usuario arrastrar y conectar las compuertas disponibles. La salida de una compuerta se puede convertir en la entrada de otra. Es decir, las compuertas sse pueden interconectar entre sí.
