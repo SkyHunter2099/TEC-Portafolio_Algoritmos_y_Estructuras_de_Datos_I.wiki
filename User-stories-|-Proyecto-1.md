@@ -1,3 +1,15 @@
+------
+
+**Planificación y administración del proyecto:**
+
+------
+
+> **Lista de features:**
+
+* 
+
+
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT619EIs6kOinLCQe1NO2xEfleYpLAZmV-va8KFkQhJVaN8Z_Dt4A)
 Yo como usuario quiero arrastrar las compuertas logicas para poder construir un circuito.
 
 Yo como usuario quiero poder ver las tablas de verdad del circuito logico.
