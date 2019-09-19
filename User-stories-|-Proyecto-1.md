@@ -1,12 +1,31 @@
 ------
 
-**Planificación y administración del proyecto:**
+# **Planificación y administración del proyecto:**
 
 ------
 
-> #### Lista de features:
+> ## Lista de features:
+> 
+> **Buttons:**
+> * File
+>   * Open Project
+>   * Save Project
+>   * Save and Exit
+> * Run
+> * Delete
+> * Clear
+> * Help
+>   * About
+>   * Wiki
+> * Gates:
+>   * AND
+>   * OR
+>   * NOT
+>   * NAND
+>   * NOR
+>   * XOR
+>   * XNOR
 
-* 
 
 
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT619EIs6kOinLCQe1NO2xEfleYpLAZmV-va8KFkQhJVaN8Z_Dt4A)
