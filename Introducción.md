@@ -1,4 +1,7 @@
 ----
-Descripción del Problema:
+**Descripción del Problema:**
+
 ----
+
 Los componentes básicos ofrecidos por este sistema son:
+
