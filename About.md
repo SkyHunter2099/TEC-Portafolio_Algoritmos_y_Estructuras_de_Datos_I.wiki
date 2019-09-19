@@ -1,6 +1,6 @@
 ---
 
-## Proyecto 3 de Taller de Programacion
+## Proyecto I de Portafolio Algoritmos y Estructuras de Datos I
 
 ---
 
@@ -12,7 +12,7 @@
 
 ****Programa de Licenciatura en Ingeniería en Computadores****
 
-****Curso: CE-1102 TALLER DE PROGRAMACION****
+****Curso: CE1103-201902****
 
 ---
 
