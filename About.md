@@ -1,6 +1,6 @@
 ---
 
-## Proyecto I | Algoritmos y Estructuras de Datos I
+## Proyecto I | Circuit Designer
 
 ---
 
