@@ -1,6 +1,6 @@
 ---
 
-## Proyecto I de Portafolio Algoritmos y Estructuras de Datos I
+## Proyecto I | Algoritmos y Estructuras de Datos I
 
 ---
 
