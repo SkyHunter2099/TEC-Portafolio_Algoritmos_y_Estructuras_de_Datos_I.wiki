@@ -1,6 +1,5 @@
 ---
 
-# Project_Porsche_918_Spyder
 ## Proyecto 3 de Taller de Programacion
 
 ---
