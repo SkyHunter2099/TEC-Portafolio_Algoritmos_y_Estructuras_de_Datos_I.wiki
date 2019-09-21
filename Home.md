@@ -13,6 +13,4 @@ Features: https://github.com/SkyHunter2099/TEC-Portafolio_Algoritmos_y_Estructur
 
 Descripción de Algoritmos Desarrollados: https://github.com/SlimeVRS/Proyecto-I-Circuit-Designer/wiki/Descripcion-de-algoritmos-desarrollados
 
-Descripcion de estructuras de datos: https://github.com/SlimeVRS/Proyecto-I-Circuit-Designer/wiki/Descripcion-de-las-estructuras-de-datos-desarrolladas.
-
 Diagrama de Clases: https://github.com/SlimeVRS/Proyecto-I-Circuit-Designer/wiki/Diagrama-de-Clases
