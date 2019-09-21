@@ -1,0 +1,1 @@
+![](https://github.com/SkyHunter2099/TEC-Portafolio_Algoritmos_y_Estructuras_de_Datos_I/blob/master/Project%20%231%20Circuit%20Designer/src/Images/Diagrama%20Application.png)
