@@ -8,6 +8,26 @@
 
 > ## Images:
 > > **getImage()**
-> > > Metodo para obtener una Imagen ya establecida. Returna una Imagen
+> > > Metodo para obtener una Imagen ya establecida. Retorna una Imagen
+
 > > **setImage()**
 > > > Metodo para establecer una Imagen segun su tipo
+
+> > **getImageView()**
+> > > Metodo para obtener una ImageView ya establecida. Retorna una ImageView
+
+> > **setImageView()**
+> > > Metodo para establecer una ImageView segun su tipo
+
+> ## Buttons:
+> > **getMenuButton()**
+> > > Metodo para obtener un MenuButton creado. Retorna un MenuButton
+
+> > **setMenuButton()**
+> > > Metodo para crear un MenuButton
+
+> > **getButton()**
+> > > Metodo para obtener un Button creado. Retorna un Button
+
+> > **setButton()**
+> > > Metodo para crear un Button
