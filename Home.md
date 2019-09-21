@@ -14,3 +14,5 @@ Features: [[Enter Here]](https://github.com/SkyHunter2099/TEC-Portafolio_Algorit
 Descripción de Algoritmos Desarrollados: [[Enter Here]](https://github.com/SlimeVRS/Proyecto-I-Circuit-Designer/wiki/Descripcion-de-algoritmos-desarrollados)
 
 Diagrama de Clases: [[Enter Here]](https://github.com/SlimeVRS/Proyecto-I-Circuit-Designer/wiki/Diagrama-de-Clases)
+
+Codigo [[Enter Here]](https://github.com/SkyHunter2099/TEC-Portafolio_Algoritmos_y_Estructuras_de_Datos_I/tree/master/Project%20%231%20Circuit%20Designer)
