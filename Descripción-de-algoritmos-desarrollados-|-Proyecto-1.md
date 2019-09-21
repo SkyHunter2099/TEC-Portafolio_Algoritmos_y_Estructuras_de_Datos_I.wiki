@@ -31,3 +31,16 @@
 
 > > **setButton()**
 > > > Metodo para crear un Button
+
+> ## Events:
+> > **DragDetected()**
+> > > Metodo para cuando se detecta que un Button esta siendo arrastrado
+
+> > **OnDragDropped()**
+> > > Metodo para agregar las compuertas al panel 
+
+> > **RectangleOnMouseDraggedEventHandler()**
+> > > Evento para establecer la compuerta en el panel despues de ser movida
+
+> > **RectangleOnMousePressedEventHandler()**
+> > > Evento para mover una compuerta en el panel 
