@@ -48,3 +48,15 @@
 
 > > **RectangleOnMousePressedEventHandler()**
 > > > Evento para mover una compuerta en el panel 
+
+> ## ButtonType:
+> Enum para delimitar el tipo de Buttons
+
+> ## MenuButtonType:
+> Enum para delimitar el tipo de MenuButtons
+
+> ## MenuItemType:
+> Enum para delimitar el tipo de MenuItem
+
+> ## ImageType:
+> Enum para delimitar el tipo de Image
