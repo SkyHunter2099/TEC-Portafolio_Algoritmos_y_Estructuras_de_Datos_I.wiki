@@ -4,9 +4,11 @@
 
 ----
 > ## Main:
+> Clase de la ventana principal de la aplicacion
 > >  En esta clase se crean nuevas instacias para los botones y las imagenes las cuales se utilizan en la creacion de la ventana principal.
 
 > ## Images:
+> Clase para establecer y obtener las imagenes
 > > **getImage()**
 > > > Metodo para obtener una Imagen ya establecida. Retorna una Imagen
 
@@ -20,6 +22,7 @@
 > > > Metodo para establecer una ImageView segun su tipo
 
 > ## Buttons:
+> Clase para la creacion de botones
 > > **getMenuButton()**
 > > > Metodo para obtener un MenuButton creado. Retorna un MenuButton
 
@@ -33,6 +36,7 @@
 > > > Metodo para crear un Button
 
 > ## Events:
+> Clase usada para organizar los eventos 
 > > **DragDetected()**
 > > > Metodo para cuando se detecta que un Button esta siendo arrastrado
 
